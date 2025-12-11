@@ -1,0 +1,25 @@
+{
+  "name": "auth-lambda-poc",
+  "version": "1.0.0",
+  "description": "POC Auth lambda architecutre with NodeJS and AWS resources",
+  "main": "index.js",
+  "scripts": {
+    "build": "zip -r lambda_deployment.zip src/ node_modules/ package.json",
+    "deploy": "npm run build && cd terraform && terraform apply",
+    "test": "npm run test"
+  },
+  "author": "Christopher Castrillon",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.943.0",
+    "@aws-sdk/client-secrets-manager": "^3.943.0",
+    "@aws-sdk/lib-dynamodb": "^3.943.0",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
