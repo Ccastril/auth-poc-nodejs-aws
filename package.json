@@ -1,7 +1,7 @@
 {
   "name": "auth-lambda-poc",
   "version": "1.0.0",
-  "description": "POC Auth lambda architecutre with NodeJS and AWS resources",
+  "description": "Serverless authentication proof of concept using Node.js, AWS Lambda, DynamoDB, Secrets Manager, and Terraform",
   "main": "index.js",
   "scripts": {
     "build": "zip -r lambda_deployment.zip src/ node_modules/ package.json",
